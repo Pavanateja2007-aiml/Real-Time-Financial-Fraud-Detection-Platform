@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Real-Time Financial Fraud Detection Platform
 
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://python.org)
@@ -273,3 +274,6 @@ python scripts/run_benchmarks.py
 ## 10. License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+=======
+# Real-Time-Financial-Fraud-Detection-Platform
+>>>>>>> e1ebe87adde4ccc5d7fb8750737fef4430bc9345
