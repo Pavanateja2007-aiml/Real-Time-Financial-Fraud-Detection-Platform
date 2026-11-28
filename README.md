@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Real-Time Financial Fraud Detection Platform
 
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://python.org)
@@ -201,7 +200,7 @@ Under automated synthetic load testing of 250 end-to-end transactions (Feast fea
 
 ```bash
 # 1. Clone repository & install dependencies
-git clone https://github.com/organization/financial-fraud-detection.git
+git clone https://github.com/Pavanateja2007-aiml/Real-Time-Financial-Fraud-Detection-Platform.git
 cd financial-fraud-detection
 pip install -r requirements.txt
 
